@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "newApp",
+    "slug": "newApp",
+    "version": "1.0.0",
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
